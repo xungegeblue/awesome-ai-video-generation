@@ -10,6 +10,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.zh-CN.md)
 [![Snapshot](https://img.shields.io/badge/snapshot-2026--12--05-blue)](#免责声明)
+[![Maintained by](https://img.shields.io/badge/maintained%20by-SentenceVideo-2F6F4E)](https://sentencevide.com)
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
@@ -26,6 +27,8 @@
 3. **榜单重排。** Sora 消费端 2026 年 4 月关停，API 9 月下线；Veo 3.1 依然擅长“被导演过的镜头”，但在盲测偏好上已掉到中游。Wan 3.0、Kling 4.0、Seedance 2.5、MiniMax H3 接管了前排。
 
 网上大多数「最佳 AI 视频」页面是互相抄的推广列表。这个仓库反过来做：**带日期、带来源、能核对**的快照——数字可以查，取舍直说，提示词可以直接粘。
+
+本列表由 **[SentenceVideo](https://sentencevide.com)** 团队维护——一个面向 Seedance 类模型的浏览器工作台。同行以同等细节列出、优先给官方链接，披露政策见 [CONTRIBUTING](CONTRIBUTING.zh-CN.md)。
 
 > **快照日期：2026 年 12 月 5 日。** Elo 来自 [Arena AI 文生视频竞技场](https://arena.ai/leaderboard/text-to-video)（51 个模型，约 98.4 万票）。价格为厂商公开美元标价。两者每周都在变，做预算前请自己复核。
 
@@ -44,6 +47,14 @@
 | 要音频 + 开源权重 | **LTX-2.5** | 22B DiT，音画同步，4K 多镜头，年收入 $10M 以下免费商用 |
 | 只有 8–12 GB 显存 | **Wan 2.2 TI2V-5B** / **FramePack** | 720p 短片，或 6 GB 跑 60 秒图生视频 |
 | 一个 key 调多个模型 | **fal.ai**、**Replicate**、**WaveSpeedAI** | 按秒计费，不用订阅 |
+
+### 三条上手路径
+
+| 路径 | 什么时候用 | 从哪开始 |
+|---|---|---|
+| **浏览器工作台** | 想同时用几个模型、一个积分余额、不装环境不配 key | [SentenceVideo](https://sentencevide.com)——文生视频、图生视频、原生音频、多镜头 |
+| **API，按秒付费** | 在做产品、做管线、要批量 | [fal.ai](https://fal.ai) · [Replicate](https://replicate.com) · [WaveSpeedAI](https://wavespeed.ai) |
+| **本地显卡** | 要许可可控、无限迭代、没有单条成本 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) + [Wan 2.2](BENCHMARKS.zh-CN.md#5-开源权重你的显卡能跑什么) |
 
 ---
 
@@ -132,6 +143,7 @@ OpenAI 于 **2026 年 4 月 26 日**关闭 Sora 消费端应用，**2026 年 9 �
 
 | 文件 | 内容 |
 |---|---|
+| [**FAQ.zh-CN.md**](FAQ.zh-CN.md) | 12 个高意图问题的短答案：哪个最好、Sora 还能不能用、能不能本地跑、真实成本、能不能商用 |
 | [**BENCHMARKS.zh-CN.md**](BENCHMARKS.zh-CN.md) | Elo 快照、规格矩阵、每条**可用**片段的成本、显存表、决策树、Sora 迁移 |
 | [**PROMPT_GUIDE.zh-CN.md**](PROMPT_GUIDE.zh-CN.md) | 运镜与光影词汇、20 个可粘贴模板、各模型脾气、失败修复表 |
 | [**CONTRIBUTING.zh-CN.md**](CONTRIBUTING.zh-CN.md) | 如何加模型、PR 格式、审核规则、披露政策 |
@@ -154,6 +166,8 @@ OpenAI 于 **2026 年 4 月 26 日**关闭 Sora 消费端应用，**2026 年 9 �
 awesome-ai-video-generation/
 ├── README.md               # 英文主页
 ├── README.zh-CN.md         # 你在这里
+├── FAQ.md                  # 12 个搜索问题的短答案
+├── FAQ.zh-CN.md
 ├── BENCHMARKS.md           # 规格、Elo、成本、显存、决策树
 ├── BENCHMARKS.zh-CN.md
 ├── PROMPT_GUIDE.md         # 运镜 / 光影提示词手册
@@ -182,7 +196,7 @@ git commit -m "fix(benchmarks): correct Kling 4.0 max duration to 30s"
 
 ## 免责声明
 
-与所列厂商无隶属关系。价格与 Elo 均为带日期的快照，不构成报价。许可摘要只是路标——商用前请读原始许可文本。生成内容涉及肖像权、著作权与披露义务，责任在使用者，不在模型。
+与所列模型厂商无隶属关系。本列表由 SentenceVideo 团队维护（见上方披露）。价格与 Elo 均为带日期的快照，不构成报价。许可摘要只是路标——商用前请读原始许可文本。生成内容涉及肖像权、著作权与披露义务，责任在使用者，不在模型。
 
 ## 许可
 

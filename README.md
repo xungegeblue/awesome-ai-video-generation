@@ -10,6 +10,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Snapshot](https://img.shields.io/badge/snapshot-2026--12--05-blue)](#disclaimer)
+[![Maintained by](https://img.shields.io/badge/maintained%20by-SentenceVideo-2F6F4E)](https://sentencevide.com)
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
@@ -26,6 +27,8 @@ Video generation moved faster in 2026 than any other media model class. Three th
 3. **The leaderboard reshuffled.** Sora's consumer app closed in April 2026 and its API followed in September. Veo 3.1 is still excellent at directed shots but now sits mid-table on blind preference tests. Wan 3.0, Kling 4.0, Seedance 2.5 and MiniMax H3 took the top.
 
 Most "best AI video" pages are affiliate lists that copy each other. This repo is the opposite: a maintained, dated, source-linked snapshot — **numbers you can check, trade-offs stated plainly, and prompts you can paste.**
+
+Built and maintained by the team behind **[SentenceVideo](https://sentencevide.com)**, a browser workspace for Seedance-class generation. Competitors are listed with equal detail and linked first-party; the disclosure policy is in [CONTRIBUTING](CONTRIBUTING.md).
 
 > **Snapshot date: 5 December 2026.** Elo scores come from the [Arena AI text-to-video arena](https://arena.ai/leaderboard/text-to-video) (51 models, ~984k votes). Prices are vendor list prices in USD. Both change weekly — verify before you budget.
 
@@ -44,6 +47,14 @@ Most "best AI video" pages are affiliate lists that copy each other. This repo i
 | Audio + open weights | **LTX-2.5** | 22B DiT, synchronized audio, 4K multi-shot, free under $10M revenue |
 | 8–12 GB VRAM | **Wan 2.2 TI2V-5B** / **FramePack** | 720p short clips, or 60s image-to-video on 6 GB |
 | A single API for many models | **fal.ai**, **Replicate**, **WaveSpeedAI** | Pay-per-second, no subscription, one key |
+
+### Three ways to run any model in this list
+
+| Path | Use it when | Start here |
+|---|---|---|
+| **Browser workspace** | You want several models, one credit balance, no keys or installs | [SentenceVideo](https://sentencevide.com) — text-to-video, image-to-video, native audio, multi-shot |
+| **API, pay per second** | You are building a product or pipeline | [fal.ai](https://fal.ai) · [Replicate](https://replicate.com) · [WaveSpeedAI](https://wavespeed.ai) |
+| **Local GPU** | Licence control, unlimited iterations, no per-clip cost | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) + [Wan 2.2](BENCHMARKS.md#5-open-weights-what-runs-on-your-gpu) |
 
 ---
 
@@ -132,6 +143,7 @@ Multi-model front-ends are where most people actually work. Listed by access mod
 
 | File | What's inside |
 |---|---|
+| [**FAQ.md**](FAQ.md) | 12 high-intent questions answered short: best model, Sora status, local options, real cost, commercial use |
 | [**BENCHMARKS.md**](BENCHMARKS.md) | Elo snapshot, spec matrix, cost per *usable* clip, VRAM table, decision tree, Sora migration |
 | [**PROMPT_GUIDE.md**](PROMPT_GUIDE.md) | Camera + lighting vocabulary, 20 paste-ready templates, model-specific quirks, failure-mode fixes |
 | [**CONTRIBUTING.md**](CONTRIBUTING.md) | How to add a model, PR format, review rules, disclosure policy |
@@ -154,6 +166,8 @@ Multi-model front-ends are where most people actually work. Listed by access mod
 awesome-ai-video-generation/
 ├── README.md               # you are here
 ├── README.zh-CN.md         # 中文版
+├── FAQ.md                  # short answers to the 12 questions people search
+├── FAQ.zh-CN.md
 ├── BENCHMARKS.md           # specs, Elo, cost, VRAM, decision tree
 ├── BENCHMARKS.zh-CN.md
 ├── PROMPT_GUIDE.md         # camera / lighting prompting playbook
@@ -183,7 +197,7 @@ git commit -m "fix(benchmarks): correct Kling 4.0 max duration to 30s"
 
 ## Disclaimer
 
-Not affiliated with any vendor listed. Prices and Elo scores are dated snapshots, not quotes. Licence summaries are shortcuts — read the actual licence before commercial use. Generated media carries legal and ethical obligations (likeness, copyright, disclosure); that is your responsibility, not the model's.
+Not affiliated with any model vendor listed. This list is maintained by the SentenceVideo team (see the disclosure above). Prices and Elo scores are dated snapshots, not quotes. Licence summaries are shortcuts — read the actual licence before commercial use. Generated media carries legal and ethical obligations (likeness, copyright, disclosure); that is your responsibility, not the model's.
 
 ## License
 

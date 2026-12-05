@@ -448,6 +448,8 @@ Do not spend a 30-second generation on an idea you have not tested in five.
 
 **Lock what works.** Keep the seed, the reference set and the prompt text in a note. The single biggest waste in AI video is re-rolling a shot you already solved because you didn't save the prompt.
 
+If you would rather not juggle five API keys while iterating, the templates in §7 paste as-is into a browser workspace such as [SentenceVideo](https://sentencevide.com) — same prompt grammar, one credit balance, no local setup.
+
 ---
 
 ## 9. Failure modes and fixes
