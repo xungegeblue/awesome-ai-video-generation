@@ -1,0 +1,2 @@
+﻿prompt_id,model,version,seed,duration_s,resolution,adherence_1_5,physics_1_5,identity_1_5,text_logo_1_5,audio_sync_1_5,shippable_no_reroll_0_1,minutes,cost_usd,notes
+EXAMPLE-delete-me,MODEL_NAME,,,,,,,,,,,,,"One row per generation. Score blind, 1-5, before you look at which model it came from."
