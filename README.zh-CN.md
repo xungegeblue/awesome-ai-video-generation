@@ -10,7 +10,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.zh-CN.md)
 [![Snapshot](https://img.shields.io/badge/snapshot-2026--12--05-blue)](#免责声明)
-[![Maintained by](https://img.shields.io/badge/maintained%20by-SentenceVideo-2F6F4E)](https://sentencevide.com)
+[![Maintained by](https://img.shields.io/badge/maintained%20by-SentenceVideo-2F6F4E)](https://sentencevideo.com)
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
@@ -28,12 +28,12 @@
 
 网上大多数「最佳 AI 视频」页面是互相抄的推广列表。这个仓库反过来做：**带日期、带来源、能核对**的快照——数字可以查，取舍直说，提示词可以直接粘。
 
-本列表由 **[SentenceVideo](https://sentencevide.com)** 团队维护——一个面向 Seedance 类模型的浏览器工作台。同行以同等细节列出、优先给官方链接，披露政策见 [CONTRIBUTING](CONTRIBUTING.zh-CN.md)。
+本列表由 **[SentenceVideo](https://sentencevideo.com)** 团队维护——一个以 Seedance 2.5 为核心的 AI 视频与图片工作台。同行以同等细节列出、优先给官方链接，披露政策见 [CONTRIBUTING](CONTRIBUTING.zh-CN.md)。
 
 > **快照日期：2026 年 12 月 5 日。** Elo 来自 [Arena AI 文生视频竞技场](https://arena.ai/leaderboard/text-to-video)（51 个模型，约 98.4 万票）。价格为厂商公开美元标价。两者每周都在变，做预算前请自己复核。
 
 > ### 不想注册五个厂商账号，先试试再说？
-> **[SentenceVideo →](https://sentencevide.com)** 是一个面向 Seedance 类模型的浏览器工作台：文生视频、图生视频、原生音频、多镜头，一个积分余额。本仓库的提示词模板可以原样粘进去。
+> **[SentenceVideo →](https://sentencevideo.com)** 用 Seedance 2.5 做文生视频和图生视频，原生音频、多镜头、最高 4K；同一个积分余额里还有 GPT Image 2 和 Nano Banana。本仓库的提示词模板可以原样粘进去。
 >
 > 下面所有内容保持中立——同行以同等深度列出，价格都带日期，没有付费位。
 
@@ -57,7 +57,7 @@
 
 | 路径 | 什么时候用 | 从哪开始 |
 |---|---|---|
-| **浏览器工作台** | 想同时用几个模型、一个积分余额、不装环境不配 key | [SentenceVideo](https://sentencevide.com)——文生视频、图生视频、原生音频、多镜头 |
+| **浏览器工作台** | 想同时用几个模型、一个积分余额、不装环境不配 key | [SentenceVideo](https://sentencevideo.com)——Seedance 2.5 视频、4K 输出，同一余额里还能出图 |
 | **API，按秒付费** | 在做产品、做管线、要批量 | [fal.ai](https://fal.ai) · [Replicate](https://replicate.com) · [WaveSpeedAI](https://wavespeed.ai) |
 | **本地显卡** | 要许可可控、无限迭代、没有单条成本 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) + [Wan 2.2](BENCHMARKS.zh-CN.md#5-开源权重你的显卡能跑什么) |
 
@@ -161,7 +161,7 @@ OpenAI 于 **2026 年 4 月 26 日**关闭 Sora 消费端应用，**2026 年 9 �
 
 | 平台 | 类型 | 说明 |
 |---|---|---|
-| [**SentenceVideo**](https://sentencevide.com) | 聚合平台 — *本仓库维护方* | Seedance 类工作台：文生视频、图生视频、原生音频、多镜头、参考图一致性，积分计费 |
+| [**SentenceVideo**](https://sentencevideo.com) | 聚合平台 — *本仓库维护方* | Seedance 2.5 文生/图生视频，原生音频、多镜头、最高 4K；同一积分余额内含 GPT Image 2 与 Nano Banana 出图 |
 | [**Krea**](https://www.krea.ai) | 聚合 | 实时画布，每天约 100 免费单位，Pro 解锁全部视频模型 |
 | [**Higgsfield**](https://higgsfield.ai) | 聚合 | 一个 key 调 50+ 模型，运镜预设，高配有“不限量”窗口 |
 | [**Magnific / Freepik**](https://www.magnific.com) | 聚合 + 素材 | 第三方模型 + 2.5 亿素材库 + 商用授权 |

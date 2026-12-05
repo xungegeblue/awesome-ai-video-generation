@@ -101,7 +101,7 @@ Average takes per keeper in real ad/social work: **2.5–4**. Use 2.5 as the opt
 
 > Where the money actually goes: at 3 takes and 1080p, a 30-second finished ad costs roughly **$45–90** in generation on Kling 4.0 or Seedance 2.5, against **$300+** on 2025-era pricing. The same ad on a $15/month credit plan is not cheaper — it is just billed before you know the take count.
 
-If you want to sanity-check these numbers before opening five vendor accounts, a browser workspace such as [SentenceVideo](https://sentencevide.com) bills the same class of models from one balance — enough to run the six-prompt test in §9 without a procurement cycle.
+If you want to sanity-check these numbers before opening five vendor accounts, a browser workspace such as [SentenceVideo](https://sentencevideo.com) bills the same class of models from one balance — enough to run the six-prompt test in §9 without a procurement cycle.
 
 ---
 

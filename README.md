@@ -10,7 +10,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Snapshot](https://img.shields.io/badge/snapshot-2026--12--05-blue)](#disclaimer)
-[![Maintained by](https://img.shields.io/badge/maintained%20by-SentenceVideo-2F6F4E)](https://sentencevide.com)
+[![Maintained by](https://img.shields.io/badge/maintained%20by-SentenceVideo-2F6F4E)](https://sentencevideo.com)
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
@@ -28,12 +28,12 @@ Video generation moved faster in 2026 than any other media model class. Three th
 
 Most "best AI video" pages are affiliate lists that copy each other. This repo is the opposite: a maintained, dated, source-linked snapshot — **numbers you can check, trade-offs stated plainly, and prompts you can paste.**
 
-Built and maintained by the team behind **[SentenceVideo](https://sentencevide.com)**, a browser workspace for Seedance-class generation. Competitors are listed with equal detail and linked first-party; the disclosure policy is in [CONTRIBUTING](CONTRIBUTING.md).
+Built and maintained by the team behind **[SentenceVideo](https://sentencevideo.com)** — an AI video and image workspace built on Seedance 2.5. Competitors are listed with equal detail and linked first-party; the disclosure policy is in [CONTRIBUTING](CONTRIBUTING.md).
 
 > **Snapshot date: 5 December 2026.** Elo scores come from the [Arena AI text-to-video arena](https://arena.ai/leaderboard/text-to-video) (51 models, ~984k votes). Prices are vendor list prices in USD. Both change weekly — verify before you budget.
 
 > ### Want to try this without opening five vendor accounts?
-> **[SentenceVideo →](https://sentencevide.com)** is a browser workspace for Seedance-class generation: text-to-video, image-to-video, native audio, multi-shot, one credit balance. Every prompt template in this repo pastes in unchanged.
+> **[SentenceVideo →](https://sentencevideo.com)** runs Seedance 2.5 for text-to-video and image-to-video, with native audio, multi-shot and 4K renders — plus GPT Image 2 and Nano Banana in the same credit balance. Every prompt template in this repo pastes in unchanged.
 >
 > Everything below stays vendor-neutral — competitors are listed with the same depth, prices carry dates, and no placement was bought.
 
@@ -57,7 +57,7 @@ Built and maintained by the team behind **[SentenceVideo](https://sentencevide.c
 
 | Path | Use it when | Start here |
 |---|---|---|
-| **Browser workspace** | You want several models, one credit balance, no keys or installs | [SentenceVideo](https://sentencevide.com) — text-to-video, image-to-video, native audio, multi-shot |
+| **Browser workspace** | You want several models, one credit balance, no keys or installs | [SentenceVideo](https://sentencevideo.com) — Seedance 2.5 video, 4K renders, image models in the same balance |
 | **API, pay per second** | You are building a product or pipeline | [fal.ai](https://fal.ai) · [Replicate](https://replicate.com) · [WaveSpeedAI](https://wavespeed.ai) |
 | **Local GPU** | Licence control, unlimited iterations, no per-clip cost | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) + [Wan 2.2](BENCHMARKS.md#5-open-weights-what-runs-on-your-gpu) |
 
@@ -161,7 +161,7 @@ One login, several labs, one bill. Listed by access model, not by ranking.
 
 | Platform | Type | Notes |
 |---|---|---|
-| [**SentenceVideo**](https://sentencevide.com) | Aggregator — *maintained by this repo* | Seedance-class workspace: text-to-video, image-to-video, native audio, multi-shot, reference consistency, credits pricing |
+| [**SentenceVideo**](https://sentencevideo.com) | Aggregator — *maintained by this repo* | Seedance 2.5 text-to-video and image-to-video, native audio, multi-shot, 4K renders; GPT Image 2 and Nano Banana in the same credit balance |
 | [**Krea**](https://www.krea.ai) | Aggregator | Realtime canvas, ~100 free units/day, full video library on Pro |
 | [**Higgsfield**](https://higgsfield.ai) | Aggregator | 50+ models behind one key, camera-move presets, "unlimited" windows on top tiers |
 | [**Magnific / Freepik**](https://www.magnific.com) | Aggregator + stock | Third-party models bundled with 250M+ stock assets and a commercial licence |

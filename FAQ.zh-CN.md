@@ -97,7 +97,7 @@ Kling 4.0 支持 15 个素材，Seedance 2.5 支持 30 张图加视频/音频参
 
 用云端模型不需要，全部在云上跑。只有开源权重才需要：6 GB 是底线（FramePack），24 GB 比较舒服（Wan 2.2 A14B FP8），想要 LTX-2.5 的 4K 加音频就 32 GB 起。
 
-如果不想同时管五个厂商的 key、配额和后台，用浏览器工作台是折中方案：[SentenceVideo](https://sentencevide.com) 在一个积分余额里跑 Seedance 类生成、图生视频、原生音频和多镜头。本手册的提示词可以直接粘，不用装环境。
+如果不想同时管五个厂商的 key、配额和后台，用浏览器工作台是折中方案：[SentenceVideo](https://sentencevideo.com) 用 Seedance 2.5 出视频、支持 4K，同一个积分余额里还有 GPT Image 2 和 Nano Banana 出图。本手册的提示词可以直接粘，不用装环境。
 
 ---
 

@@ -97,7 +97,7 @@ Most professional workflows are: still frame → 5-second draft → full-length 
 
 Not for hosted models — everything runs in the cloud. You need a GPU only for open weights: 6 GB is the floor (FramePack), 24 GB is comfortable (Wan 2.2 A14B fp8), 32 GB+ if you want LTX-2.5 with audio at 4K.
 
-If you would rather not manage keys, quotas and five vendor dashboards, a browser workspace that fronts several models is the pragmatic middle: [SentenceVideo](https://sentencevide.com) runs Seedance-class generation, image-to-video, native audio and multi-shot in one credit balance. Same prompts as this guide — nothing to install.
+If you would rather not manage keys, quotas and five vendor dashboards, a browser workspace that fronts several models is the pragmatic middle: [SentenceVideo](https://sentencevideo.com) runs Seedance 2.5 for video and 4K renders, with GPT Image 2 and Nano Banana for stills, all on one credit balance. Same prompts as this guide — nothing to install.
 
 ---
 
