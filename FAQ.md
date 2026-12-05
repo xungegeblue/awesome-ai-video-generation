@@ -14,7 +14,7 @@
 
 ### 1. What is the best AI video model right now?
 
-There is no single best — there is a best for a shot. As of December 2026 the blind-preference leader is **Gemini Omni 1.2 Flash** (1541 Elo on Arena AI), the best long-take model is **Kling 4.0** or **Seedance 2.5** (30 seconds in one pass), and the best value is **MiniMax H3** (~$4.80 per minute of output).
+There is no single best — there is a best for a shot. As of December 2026 the blind-preference leader is **Gemini Omni 1.2 Flash** (1541 Elo on Arena AI), the best long-take models are **Kling 4.0** or **Seedance 2.5** (30 seconds in one pass), and the best value is **MAGI-2**: ¥0.5/second (~$0.07) for 1080p with native dialogue and foley.
 
 Full ranking, including where Veo 3.1 and Runway actually win: [BENCHMARKS §2](BENCHMARKS.md#2-leaderboard-snapshot) · Use-case picks: [§7](BENCHMARKS.md#7-choosing-in-four-questions).
 
@@ -49,7 +49,7 @@ Read the licence before commercial work — two of those are not Apache/MIT: [BE
 
 ### 5. How much does a 10-second AI video cost?
 
-List prices run from **$0.80** (MiniMax H3, 768p) to **$11.60** (Seedance 2.5, 1080p). But you rarely ship the first take. At 2.5 attempts per keeper the real range is **$2 to $29** per usable clip.
+List prices run from **$0.70** (MAGI-2, 1080p with audio) to **$11.60** (Seedance 2.5, 1080p). But you rarely ship the first take. At 2.5 attempts per keeper the real range is **$1.75 to $29** per usable clip.
 
 The full table, plus why subscription plans hide this: [BENCHMARKS §4](BENCHMARKS.md#4-cost-per-usable-clip).
 
@@ -115,7 +115,7 @@ Licence summary: [BENCHMARKS §5](BENCHMARKS.md#open-weight-licences-in-one-para
 
 ### 12. How long can one clip be, and what resolution should I pick?
 
-Single-pass limits in 2026: **30 s** (Kling 4.0, Seedance 2.5, Wan 3.0), **15 s** (Gemini Omni, MiniMax H3, Grok), **10 s** (Runway Gen-4.5, Luma), **8 s** (Veo 3.1, extendable).
+Single-pass limits in 2026: **30 s** (Kling 4.0, Seedance 2.5, Wan 3.0, MAGI-2), **15 s** (Gemini Omni, MiniMax H3, Grok), **10 s** (Runway Gen-4.5, Luma), **8 s** (Veo 3.1, extendable).
 
 On resolution: generate at **720p** to iterate, **1080p** for delivery, **4K** only for a hero shot or a crop-in. Most 4K outputs are upscales, and 4K costs roughly 1.6× the 1080p rate on Seedance — you are paying for pixels the platform will compress anyway.
 

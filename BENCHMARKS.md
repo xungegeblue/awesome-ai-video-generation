@@ -51,6 +51,8 @@ Arena AI, 1 December 2026 — 51 models, ~984k votes, text-to-video with audio w
 | 14 | Sora 2 Pro ⚫ | OpenAI | 1368 | −173 | $0.80 |
 | 15 | Veo 3.1 (audio) | Google DeepMind | 1364 | −177 | $3.20 |
 
+**Just outside this table:** Sand.ai's **MAGI-2** (480B MoE, released 25 Nov 2026) reports **1150.3** on Artificial Analysis Video Arena v2.1 — a different scale and vote pool, so it does not belong in the column above. On its own board that is +151.8 over the August preview; the company claims #1 overall and #1 on image-to-video. Treat those as directional until independent votes accumulate.
+
 **Read this carefully.** A 36-point gap (Kling 4.0 → Gemini) is a real but modest difference in crowd preference; a 177-point gap (Veo 3.1 → Gemini) is a different era of output. But Veo 3.1 at $3.20 a clip still wins when the brief is "a 6-second shot with two lines of dialogue, delivered clean" — preference Elo does not score reliability.
 
 ---
@@ -64,6 +66,7 @@ Arena AI, 1 December 2026 — 51 models, ~984k votes, text-to-video with audio w
 | Grok Imagine 1.5 | 1–15 s | 480p–1080p | ✅ lip-sync | 14 img / 3 voice / 4 keyframes | ❌ | ✅ (720p only) | ✅ |
 | Seedance 2.5 | 4–30 s | up to 4K | ✅ | 30 images + video/audio refs | ✅ up to 6 cuts | ✅ + extend | ✅ |
 | Wan 3.0 | 2–30 s | 480p / 720p / 1080p | ✅ dialogue + BGM + SFX | 10 img / 5 vid / 5 audio / docs | ✅ | ✅ + extend | ✅ |
+| MAGI-2 | 4–30 s | 1080p, 25 fps | ✅ dialogue + foley + music | 10 img / 5 vid / 5 audio | ✅ timeline cuts | ✅ | ✅ |
 | MiniMax H3 | 4–15 s | 768p → 2K | ✅ stereo | image refs | partial | — | ✅ |
 | Veo 3.1 | 4/6/8 s (+extend) | 720p–4K, 24 fps | ✅ | first/last frame + 3 refs | ❌ | extend only | ✅ |
 | Runway Gen-4.5 | 2–10 s | 720p (4K upscale) | ❌ | first/last frame, motion brush | ❌ | Aleph-style edits | ✅ |
@@ -87,6 +90,7 @@ Average takes per keeper in real ad/social work: **2.5–4**. Use 2.5 as the opt
 
 | Model | List $/s | 10 s list | Per keeper @2.5 takes | Notes |
 |---|---:|---:|---:|---|
+| MAGI-2 (1080p) | ~$0.07 | $0.70 | **$1.75** | ¥0.5/s official → 30 s ≈ ¥15 (~$2.10); cheapest 1080p with sound |
 | MiniMax H3 (768p) | $0.08 | $0.80 | **$2.00** | Cheapest credible output; open weights for self-host |
 | Luma Ray 3.14 | $0.09 | $0.90 | $2.25 | Silent, 16-bit HDR, 10 s cap |
 | Gemini Omni 1.2 Flash | ~$0.07–0.10 | $0.70–1.00 | $1.75–2.50 | Fastest frontier tier; 15 s cap |
@@ -119,10 +123,11 @@ If you want to sanity-check these numbers before opening five vendor accounts, a
 | Mochi 1 | 10B | Apache-2.0 | 24 GB+ | 20 GB | Motion realism |
 | CogVideoX-5B | 5B | Custom | 16 GB | 12 GB | Legacy, huge LoRA ecosystem |
 | SkyReels V3 | 1.3B / 14B | Open weights | 24 GB | 12 GB (1.3B) | Long clips by chaining |
+| MAGI-2 Preview | 114B MoE / 6B active | **Apache-2.0** | Multi-GPU | ~307 GB weights | Joint audio-video at open weights |
 
 ### Open-weight licences, in one paragraph
 
-**Apache-2.0 / MIT** (Wan 2.2, Mochi 1, LongCat-Video): use commercially, no revenue cap, no region lock. **Community licences** (LTX-2.x, HunyuanVideo 1.5, MiniMax H3): free to download and run, but LTX caps free commercial use at $10M annual revenue, and Hunyuan/H3 exclude the EU, UK and South Korea — H3 also excludes the US. Those exclusions are about *where you are*, not where the video is shown. Read the licence file, not the model card summary.
+**Apache-2.0 / MIT** (Wan 2.2, Mochi 1, LongCat-Video, MAGI-2 Preview): use commercially, no revenue cap, no region lock. **Community licences** (LTX-2.x, HunyuanVideo 1.5, MiniMax H3): free to download and run, but LTX caps free commercial use at $10M annual revenue, and Hunyuan/H3 exclude the EU, UK and South Korea — H3 also excludes the US. Those exclusions are about *where you are*, not where the video is shown. Read the licence file, not the model card summary.
 
 ---
 
@@ -133,6 +138,7 @@ If you want to sanity-check these numbers before opening five vendor accounts, a
 | **Gemini Omni 1.2 Flash** | Prompt adherence, clean 1080p, dialogue that lands, 15 s, speed | Long-form continuity; 4K; fine-grained camera UI |
 | **Kling 4.0** | 30 s takes, motion-heavy subjects, Asian faces/skin, 10 keyframes, price/length ratio | API pricing still unsettled; HDR "coming soon"; data residency |
 | **Seedance 2.5** | Reference fidelity (30 images), multi-shot, prompt-based edit + extend, 4K | Cost at 1080p; over-stylised motion; queue times |
+| **MAGI-2** | 30 s 1080p with native dialogue/foley/music at ¥0.5/s, 20 multimodal refs, timeline cuts, runs on domestic Chinese silicon | 480B weights still closed (only the 114B preview is Apache-2.0); 1080p ceiling; independent votes still thin |
 | **Wan 3.0** | Document/slide → video, multilingual dialogue, 20 multimodal refs, $0.05/s floor | No open weights, no free tier, 1080p cap |
 | **MiniMax H3** | Cost, stereo audio, open weights, surprisingly good at 768p | 15 s cap, 768p native, licence excludes major markets |
 | **Veo 3.1** | Directed camera grammar, first/last-frame control, audio reliability, 4K | Price ($0.40/s), 8 s cap, mid-table preference score, Gemini API preview retired |
@@ -173,6 +179,7 @@ flowchart TD
 | Explainer from a PDF deck | Wan 3.0 | — |
 | Local, unlimited iteration | Wan 2.2 A14B | LTX-2.5 |
 | Batch 500 clips/month | MiniMax H3 | Gemini Omni Flash |
+| 30 s spot with dialogue, tight budget | MAGI-2 | Kling 4.0 |
 
 ---
 
@@ -211,6 +218,7 @@ A reusable scoring sheet and prompt set: [`assets/`](assets/) — bring your own
 - [Google Cloud — Veo 3.1 model card](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/models/veo/3-1-generate-preview)
 - [Alibaba Cloud — Wan 3.0 video generation guide](https://www.alibabacloud.com/help/en/model-studio/wan3-video-generation-guide)
 - [Volcengine Ark — Seedance 2.5 pricing](https://www.volcengine.com/docs/82379/1099320)
+- [Sand.ai — MAGI-2 technical release](https://sand.ai/blog/magi-2) and launch pricing (~¥0.5/s, 2026-11-25); preview weights: `sand-ai/MAGI-2-preview` on Hugging Face
 - Kling AI developer pricing page (checked 2026-10-05), Runway pricing page (2026-11), MiniMax H3 model card (2026-08)
 - Licence texts: Wan 2.2 (Apache-2.0), LTX-2.5 Community, HunyuanVideo 1.5, MiniMax H3 Community, LongCat-Video (MIT)
 

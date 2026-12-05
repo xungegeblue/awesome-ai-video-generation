@@ -257,6 +257,26 @@ and pedals, then a low angle as she stands on the pedals. Early morning,
 low sun, long shadows. Audio: chain whir, wind, birds.
 ```
 
+### MAGI-2
+
+为长脚本设计（提示词最长约 2 万字符），支持明确时间点、20 份参考素材、在时间线上指定切镜。写法是“30 秒一镜到底的分镜表”，不是情绪散文。
+
+```
+30s single take, 1080p, 25fps.
+0-6s: wide, a workshop at dawn, dust in a low sunbeam, slow push-in, 35mm.
+6-14s: medium, a woman in a canvas apron lifts a ceramic bowl, turns it to
+the window, static camera, 50mm.
+14-22s: macro, glaze running over the rim, raking side light, 100mm.
+22-30s: close-up, she sets the bowl down and exhales, 85mm, backlit rim.
+References: image 1 = her face, image 2 = the apron, images 3-4 = the
+workshop. Keep wardrobe and light direction constant across all four shots.
+Audio: kiln hum, footsteps on concrete, breath. Dialogue: none. No music.
+```
+
+- **每个切点都给时间码。**「14 秒切」有效，「然后切一下」无效。
+- 最多 10 图 + 5 视频 + 5 音频，每份素材只分配一个作用。
+- 音频同一次生成，后期要自己配乐就写 `no music`。
+
 ---
 
 ## 7. 二十个可直接用的模板

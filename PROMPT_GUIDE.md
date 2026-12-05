@@ -257,6 +257,26 @@ and pedals, then a low angle as she stands on the pedals. Early morning,
 low sun, long shadows. Audio: chain whir, wind, birds.
 ```
 
+### MAGI-2
+
+Built for long, scripted prompts (up to ~20k characters) with explicit timings, up to 20 references, and shot cuts you place on a timeline. Write it like a shot list for a 30-second take, not like a mood paragraph.
+
+```
+30s single take, 1080p, 25fps.
+0-6s: wide, a workshop at dawn, dust in a low sunbeam, slow push-in, 35mm.
+6-14s: medium, a woman in a canvas apron lifts a ceramic bowl, turns it to
+the window, static camera, 50mm.
+14-22s: macro, glaze running over the rim, raking side light, 100mm.
+22-30s: close-up, she sets the bowl down and exhales, 85mm, backlit rim.
+References: image 1 = her face, image 2 = the apron, images 3-4 = the
+workshop. Keep wardrobe and light direction constant across all four shots.
+Audio: kiln hum, footsteps on concrete, breath. Dialogue: none. No music.
+```
+
+- **Timecode every cut.** "Cut at 14s" lands; "then we cut" does not.
+- Up to 10 images + 5 videos + 5 audio clips — assign each a single role.
+- Native audio is generated in the same pass; state `no music` if you will score it later.
+
 ---
 
 ## 7. Twenty paste-ready templates

@@ -24,7 +24,7 @@ Video generation moved faster in 2026 than any other media model class. Three th
 
 1. **Sound became table stakes.** Native dialogue, SFX and ambience are now generated with the picture, not layered afterwards — on LTX-2.5 in open weights and on every frontier API.
 2. **Single-pass length tripled.** 30-second shots with 10 keyframes and 15 reference assets are normal at the top of the market; 8 seconds was the ceiling in 2025.
-3. **The leaderboard reshuffled.** Sora's consumer app closed in April 2026 and its API followed in September. Veo 3.1 is still excellent at directed shots but now sits mid-table on blind preference tests. Wan 3.0, Kling 4.0, Seedance 2.5 and MiniMax H3 took the top.
+3. **The leaderboard reshuffled — and the price floor broke.** Sora's consumer app closed in April 2026 and its API followed in September. Veo 3.1 is still excellent at directed shots but now sits mid-table on blind preference tests. Wan 3.0, Kling 4.0, Seedance 2.5 and MiniMax H3 took the top — then **MAGI-2** shipped 30-second 1080p with native audio at ¥0.5/second — about a tenth of Seedance 2.5's 1080p rate.
 
 Most "best AI video" pages are affiliate lists that copy each other. This repo is the opposite: a maintained, dated, source-linked snapshot — **numbers you can check, trade-offs stated plainly, and prompts you can paste.**
 
@@ -45,7 +45,8 @@ Built and maintained by the team behind **[SentenceVideo](https://sentencevideo.
 |---|---|---|
 | Best overall quality today | **Gemini Omni 1.2 Flash** | #1 blind preference (1541 Elo), native audio, fastest frontier tier, ~$0.70 per clip |
 | Long single takes (up to 30s) | **Kling 4.0** or **Seedance 2.5** | 3–30s in one pass, 10 keyframes, 15–30 reference assets |
-| Cheapest credible output | **MiniMax H3** | ~$4.80/min API, 768p + stereo audio, and open weights for self-hosting |
+| Cheapest 1080p with sound | **MAGI-2** | ¥0.5/s (~$0.07/s), 30s one pass, native dialogue + foley + music |
+| Cheapest credible output (open weights) | **MiniMax H3** | ~$4.80/min API, 768p + stereo audio, and weights you can self-host |
 | Camera language and editing | **Runway Gen-4.5** | Motion brush, camera control, and a real edit timeline around the model |
 | Product / e-commerce spots | **Seedance 2.5** or **Kling 4.0** | Reference-driven consistency, multi-shot, prompt-based edits |
 | Running locally, no strings | **Wan 2.2 A14B** (Apache-2.0) | The only frontier-adjacent model with a truly permissive licence |
@@ -75,6 +76,7 @@ Built and maintained by the team behind **[SentenceVideo](https://sentencevideo.
 | **Kling 4.0** | Kuaishou | 30 s | 4K · 21:9 | ✅ stereo | 1505 | 🔵🟣 |
 | **Grok Imagine Video 1.5** | xAI | 15 s | 1080p | ✅ lip-sync | 1487 | 🔵🟣 |
 | **Seedance 2.5** | ByteDance | 30 s | 4K | ✅ | 1487 | 🔵🟣 |
+| **MAGI-2** | Sand.ai | 30 s | 1080p · 25 fps | ✅ dialogue+foley+music | — † | 🔵🟣 |
 | **Wan 3.0** | Alibaba | 30 s | 1080p | ✅ dialogue+BGM+SFX | 1476 | 🔵 |
 | **MiniMax H3** | MiniMax | 15 s | 768p → 2K | ✅ stereo | 1456 | 🔵🟢* |
 | **FLUX 3 Video** | Black Forest Labs | 10 s | 1080p | ✅ | 1456 | 🔵🟣 |
@@ -85,6 +87,8 @@ Built and maintained by the team behind **[SentenceVideo](https://sentencevideo.
 | **Sora 2** ⚫ | OpenAI | — | — | ✅ | 1368 | ⚫ retired |
 
 \* Open weights exist, but the licence excludes some regions (see [BENCHMARKS](BENCHMARKS.md#open-weight-licences-in-one-paragraph)).
+
+† Sand.ai reports **1150.3** on Artificial Analysis Video Arena v2.1 (four-task average) — a different scale and vote pool from the Arena AI column above, so the two are not comparable. Full breakdown in [BENCHMARKS](BENCHMARKS.md#2-leaderboard-snapshot).
 
 ### Also shipping — same tier, different niche
 
@@ -120,10 +124,10 @@ OpenAI closed the Sora consumer app on **26 April 2026** and sunset the Sora 2 A
 | **Mochi 1** | Genmo | 10B | ❌ | Apache-2.0 | 24 GB+ |
 | **CogVideoX-5B** | Zhipu | 5B | ❌ | Custom | 12–16 GB |
 | **FramePack** | lllyasviel | ~13B | ❌ | Open weights | **6 GB** |
-| **MAGI-1** | Sand.ai | 24B | ❌ | Open weights | 24 GB+ |
+| **MAGI-2 Preview** | Sand.ai | 114B MoE (6B active) | ✅ joint A/V | **Apache-2.0** | ~307 GB weights, multi-GPU |
 | **Kandinsky 5.0 Video** | Sber AI | — | ❌ | Open weights | 12–24 GB |
 
-**Reality check:** Wan 2.5, 2.6 and 3.0 were expected to ship open and did not — they are API-only. If a list tells you otherwise, it is out of date. The strongest *downloadable* models remain Wan 2.2 and LTX-2.5.
+**Reality check:** Wan 2.5, 2.6 and 3.0 were expected to ship open and did not — they are API-only. If a list tells you otherwise, it is out of date. The strongest *downloadable* models remain Wan 2.2 and LTX-2.5. One new exception: **MAGI-2 Preview** is Apache-2.0 with joint audio-video, but ~307 GB of weights puts it on a multi-GPU box, not a desktop.
 
 ### Frameworks, UIs and training tools
 
