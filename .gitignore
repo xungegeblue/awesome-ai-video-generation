@@ -1,0 +1,12 @@
+# Local agent / IDE workspace data
+.workbuddy/
+.vscode/
+.idea/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Scratch files
+.tmp-*
+*.log
