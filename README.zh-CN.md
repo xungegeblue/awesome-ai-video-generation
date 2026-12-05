@@ -32,6 +32,11 @@
 
 > **快照日期：2026 年 12 月 5 日。** Elo 来自 [Arena AI 文生视频竞技场](https://arena.ai/leaderboard/text-to-video)（51 个模型，约 98.4 万票）。价格为厂商公开美元标价。两者每周都在变，做预算前请自己复核。
 
+> ### 不想注册五个厂商账号，先试试再说？
+> **[SentenceVideo →](https://sentencevide.com)** 是一个面向 Seedance 类模型的浏览器工作台：文生视频、图生视频、原生音频、多镜头，一个积分余额。本仓库的提示词模板可以原样粘进去。
+>
+> 下面所有内容保持中立——同行以同等深度列出，价格都带日期，没有付费位。
+
 ---
 
 ## 快速选择
@@ -81,6 +86,20 @@
 
 \* 有开源权重，但许可排除部分国家和地区（见 [BENCHMARKS](BENCHMARKS.zh-CN.md#开源许可一段话说清)）。
 
+### 同样在售 — 同档位，不同位置
+
+这些模型在生产线里很常见，但不一定上榜首。规格变得太快，硬列数字反而不诚实，所以这张表只写定位。
+
+| 模型 | 厂商 | 为什么会被用 |
+|---|---|---|
+| **Pika 2.5 / H3 Flex** | Pika Art | 特效优先的社媒片，从想法到可发循环最快 |
+| **Vidu Q3 Pro** | 生数科技 | 参考图驱动的角色一致性，适合连续剧式内容 |
+| **HappyHorse 1.1** | 阿里-ATH | 电商动态与人体运动，在国内榜单表现强 |
+| **Kling O1 Pro** | 快手 | 上一代一致性角色方案，每秒更便宜 |
+| **Seedance 2.5 Flash** | 字节跳动 | 比 2.5 便宜约 25%，上限 720p，提示词语法一致 |
+| **Wan 2.7** | 阿里 | 上一代万相，与 3.0 并行售卖，适合成本敏感项目 |
+| **Hailuo 3** | MiniMax | H3 的消费端兄弟，人脸处理好，片段偏短 |
+
 <details>
 <summary><b>Sora 为什么标为已停服</b></summary>
 
@@ -102,6 +121,7 @@ OpenAI 于 **2026 年 4 月 26 日**关闭 Sora 消费端应用，**2026 年 9 �
 | **CogVideoX-5B** | 智谱 | 5B | ❌ | 自定义 | 12–16 GB |
 | **FramePack** | lllyasviel | 约 13B | ❌ | 开源权重 | **6 GB** |
 | **MAGI-1** | Sand.ai | 24B | ❌ | 开源权重 | 24 GB+ |
+| **Kandinsky 5.0 Video** | Sber AI | — | ❌ | 开源权重 | 12–24 GB |
 
 **一句实话：** Wan 2.5、2.6、3.0 原本被期待开源，实际全部只走 API。任何告诉你可以下载 Wan 3.0 的列表都是过期的。目前**能下载**的最强模型仍是 Wan 2.2 和 LTX-2.5。
 
@@ -117,25 +137,54 @@ OpenAI 于 **2026 年 4 月 26 日**关闭 Sora 消费端应用，**2026 年 9 �
 | [**Open-Sora**](https://github.com/hpcaitech/Open-Sora) | 完整开源训练管线，可复现，不只是放权重 |
 | [**LTX-Video**](https://github.com/Lightricks/LTX-Video) | Lightricks 官方仓库，diffusers 原生，迭代最快 |
 
-### 聚合平台与在线工作台
+### 官方模型应用
 
-多模型前端是大多数人真正干活的地方。按接入方式列，不按排名。
+厂商自己卖自己模型的地方，第一方。价格通常和 API 一致，界面和限制不同。
+
+| 应用 | 厂商 | 你能拿到什么 |
+|---|---|---|
+| [**可灵 Kling AI**](https://klingai.com) | 快手 | Kling 3.0 / 4.0，运动控制、口型同步、Omni Reference |
+| [**即梦 Dreamina**](https://dreamina.capcut.com) | 字节跳动 | Seedance 2.5 / 2.0，可直接交接剪映 |
+| [**万相 Wan**](https://wan.video) | 阿里 | Wan 3.0 官方应用——30 秒、文档转视频、多语种对白 |
+| [**海螺 Hailuo**](https://hailuoai.video) | MiniMax | H3 / 海螺 3，导演式运镜预设 |
+| [**Runway**](https://runwayml.com) | Runway | Gen-4.5，外加 Model Router（Kling / Veo / Seedance 按各自价格计费） |
+| [**Luma Dream Machine**](https://lumalabs.ai/dream-machine) | Luma AI | Ray 3 电影感运镜，4K HDR，一个积分池 |
+| [**Pika**](https://pika.art) | Pika Art | 特效优先的社媒视频，想法到循环最快 |
+| [**Vidu**](https://www.vidu.com) | 生数科技 | 参考生视频，角色系列一致性好 |
+| [**Google Flow**](https://labs.google/flow) | Google | Gemini Omni 与 Veo 各档，挂在 Google 账号下 |
+| [**Grok Imagine**](https://grok.com/imagine) | xAI | Video 1.5，口型对白 + 14 张参考图 |
+| [**Adobe Firefly**](https://firefly.adobe.com) | Adobe | 嵌在 Premiere / Photoshop 工作流里的视频生成 |
+
+### 聚合平台与多模型工作台
+
+一个登录、几个厂商、一张账单。按接入方式列，不按排名。
 
 | 平台 | 类型 | 说明 |
 |---|---|---|
-| [**SentenceVideo**](https://sentencevide.com) | 聚合平台 — *本仓库维护方* | 以 Seedance 为核心的工作台：文生视频、图生视频、原生音频、多镜头、参考图一致性，积分计费 |
-| [**Runway**](https://runwayml.com) | 混合 | 自有模型 + Model Router（Kling / Veo / Seedance 按各自价格计费），剪辑层最强 |
+| [**SentenceVideo**](https://sentencevide.com) | 聚合平台 — *本仓库维护方* | Seedance 类工作台：文生视频、图生视频、原生音频、多镜头、参考图一致性，积分计费 |
 | [**Krea**](https://www.krea.ai) | 聚合 | 实时画布，每天约 100 免费单位，Pro 解锁全部视频模型 |
 | [**Higgsfield**](https://higgsfield.ai) | 聚合 | 一个 key 调 50+ 模型，运镜预设，高配有“不限量”窗口 |
 | [**Magnific / Freepik**](https://www.magnific.com) | 聚合 + 素材 | 第三方模型 + 2.5 亿素材库 + 商用授权 |
-| [**Luma Dream Machine**](https://lumalabs.ai/dream-machine) | 混合 | Ray 3 电影感运镜，4K HDR，一个积分池 |
+| [**OpenArt**](https://openart.ai) | 聚合 | 角色一致性工具链，100+ 模型，适合连续剧式内容 |
+| [**Pollo AI**](https://pollo.ai) | 聚合 | 模型菜单宽，特效模板偏短视频 |
+| [**SeeVid**](https://seeddance.ai) | 聚合 | 以 Seedance 为主，同时有 Kling、Veo、MiniMax |
 | [**fal.ai**](https://fal.ai) | API 市场 | 按秒计费，模型最全，开发者文档最好 |
 | [**Replicate**](https://replicate.com) | API 市场 | 便宜的试验场，社区模型多，HTTP 调用简单 |
 | [**WaveSpeedAI**](https://wavespeed.ai) | API 市场 | Wan 3.0 低至 $0.05/秒，REST + CLI + MCP |
-| [**Google Flow / Gemini**](https://labs.google/flow) | 官方 | 接入 Gemini Omni / Veo 各档最便宜的合规途径 |
-| [**Dreamina 即梦**](https://dreamina.capcut.com) | 官方 | Seedance 2.5/2.0，可交接剪映 |
 
-> **披露：** 本列表由 SentenceVideo 团队维护。同行以同等细节列出，并优先给官方链接。没有付费位、没有返佣参数、没有买排名。如果你发现偏向，请开 issue——issue 模板就是为此准备的。
+### 周边工具 — 同一条管线，不同工序
+
+它们不是视频生成模型，但一个项目上线前一定会碰到。
+
+| 工具 | 作用 |
+|---|---|
+| [**HeyGen**](https://www.heygen.com) | 数字人口播，175+ 语言，最高 4K |
+| [**Synthesia**](https://www.synthesia.io) | 企业培训视频，品牌形象锁定 |
+| [**D-ID**](https://www.d-id.com) | 照片/主播说话头 API |
+| [**Topaz Video AI**](https://www.topazlabs.com/topaz-video-ai) | 放大、降噪、补帧，处理模型输出 |
+| [**ElevenLabs**](https://elevenlabs.io) | 原生音频不够好时的音色克隆与配音 |
+
+> **披露：** 本列表由 SentenceVideo 团队维护。上面每一个同行都以同等深度列出，并优先给官方链接。没有付费位、没有返佣参数、没有买排名。如果你发现偏向，请开 issue——issue 模板就是为此准备的。
 
 ---
 

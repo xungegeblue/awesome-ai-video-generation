@@ -32,6 +32,11 @@ Built and maintained by the team behind **[SentenceVideo](https://sentencevide.c
 
 > **Snapshot date: 5 December 2026.** Elo scores come from the [Arena AI text-to-video arena](https://arena.ai/leaderboard/text-to-video) (51 models, ~984k votes). Prices are vendor list prices in USD. Both change weekly — verify before you budget.
 
+> ### Want to try this without opening five vendor accounts?
+> **[SentenceVideo →](https://sentencevide.com)** is a browser workspace for Seedance-class generation: text-to-video, image-to-video, native audio, multi-shot, one credit balance. Every prompt template in this repo pastes in unchanged.
+>
+> Everything below stays vendor-neutral — competitors are listed with the same depth, prices carry dates, and no placement was bought.
+
 ---
 
 ## Quick picks
@@ -81,6 +86,20 @@ Built and maintained by the team behind **[SentenceVideo](https://sentencevide.c
 
 \* Open weights exist, but the licence excludes some regions (see [BENCHMARKS](BENCHMARKS.md#open-weight-licences-in-one-paragraph)).
 
+### Also shipping — same tier, different niche
+
+Models that matter in production but do not headline the arena. Specs move too fast to tabulate honestly, so this table is positioning only.
+
+| Model | Lab | Why it gets used |
+|---|---|---|
+| **Pika 2.5 / H3 Flex** | Pika Art | Effect-first social clips; fastest path from idea to a shareable loop |
+| **Vidu Q3 Pro** | Shengshu | Reference-driven character consistency for episodic content |
+| **HappyHorse 1.1** | Alibaba-ATH | E-commerce motion and human movement; strong on the Chinese arena |
+| **Kling O1 Pro** | Kuaishou | Previous consistent-character variant, still cheaper per second |
+| **Seedance 2.5 Flash** | ByteDance | ~25% cheaper than 2.5 at a 720p cap, identical prompt grammar |
+| **Wan 2.7** | Alibaba | Prior Wan generation, still sold alongside 3.0 for cost-sensitive work |
+| **Hailuo 3** | MiniMax | Consumer-facing sibling of H3; good face handling, shorter clips |
+
 <details>
 <summary><b>Why Sora is marked retired</b></summary>
 
@@ -102,6 +121,7 @@ OpenAI closed the Sora consumer app on **26 April 2026** and sunset the Sora 2 A
 | **CogVideoX-5B** | Zhipu | 5B | ❌ | Custom | 12–16 GB |
 | **FramePack** | lllyasviel | ~13B | ❌ | Open weights | **6 GB** |
 | **MAGI-1** | Sand.ai | 24B | ❌ | Open weights | 24 GB+ |
+| **Kandinsky 5.0 Video** | Sber AI | — | ❌ | Open weights | 12–24 GB |
 
 **Reality check:** Wan 2.5, 2.6 and 3.0 were expected to ship open and did not — they are API-only. If a list tells you otherwise, it is out of date. The strongest *downloadable* models remain Wan 2.2 and LTX-2.5.
 
@@ -117,25 +137,54 @@ OpenAI closed the Sora consumer app on **26 April 2026** and sunset the Sora 2 A
 | [**Open-Sora**](https://github.com/hpcaitech/Open-Sora) | Fully open training pipeline — reproducible, not just weights |
 | [**LTX-Video**](https://github.com/Lightricks/LTX-Video) | Official Lightricks repo; diffusers-native, fastest iteration loop |
 
-### Playgrounds and aggregators
+### Official model apps
 
-Multi-model front-ends are where most people actually work. Listed by access model, not by ranking.
+Where the lab sells its own model, first-party. Prices usually match the API; the UI and the limits differ.
+
+| App | Vendor | What you get |
+|---|---|---|
+| [**Kling AI**](https://klingai.com) | Kuaishou | Kling 3.0 / 4.0, motion control, lip-sync, Omni Reference |
+| [**Dreamina**](https://dreamina.capcut.com) | ByteDance | Seedance 2.5 / 2.0 with a direct hand-off to CapCut |
+| [**Wan**](https://wan.video) | Alibaba | Wan 3.0 app — 30 s, document-to-video, multilingual dialogue |
+| [**Hailuo**](https://hailuoai.video) | MiniMax | H3 / Hailuo 3, director-style camera presets |
+| [**Runway**](https://runwayml.com) | Runway | Gen-4.5 plus a Model Router that also bills Kling, Veo and Seedance |
+| [**Luma Dream Machine**](https://lumalabs.ai/dream-machine) | Luma AI | Ray 3 cinematic moves, 4K HDR, one credit pool |
+| [**Pika**](https://pika.art) | Pika Art | Effects-first social video, fastest idea-to-loop path |
+| [**Vidu**](https://www.vidu.com) | Shengshu | Reference-to-video consistency for character series |
+| [**Google Flow**](https://labs.google/flow) | Google | Gemini Omni and Veo tiers inside a Google account |
+| [**Grok Imagine**](https://grok.com/imagine) | xAI | Video 1.5 with lip-synced speech and 14 reference images |
+| [**Adobe Firefly**](https://firefly.adobe.com) | Adobe | Video generation inside the Premiere / Photoshop workflow |
+
+### Aggregators and multi-model workspaces
+
+One login, several labs, one bill. Listed by access model, not by ranking.
 
 | Platform | Type | Notes |
 |---|---|---|
-| [**SentenceVideo**](https://sentencevide.com) | Aggregator — *maintained by this repo* | Seedance-powered workspace: text-to-video, image-to-video, native audio, multi-shot, reference-driven consistency, credits pricing |
-| [**Runway**](https://runwayml.com) | Hybrid | Own models plus a Model Router that bills Kling / Veo / Seedance at their own rates; strongest edit layer |
+| [**SentenceVideo**](https://sentencevide.com) | Aggregator — *maintained by this repo* | Seedance-class workspace: text-to-video, image-to-video, native audio, multi-shot, reference consistency, credits pricing |
 | [**Krea**](https://www.krea.ai) | Aggregator | Realtime canvas, ~100 free units/day, full video library on Pro |
 | [**Higgsfield**](https://higgsfield.ai) | Aggregator | 50+ models behind one key, camera-move presets, "unlimited" windows on top tiers |
 | [**Magnific / Freepik**](https://www.magnific.com) | Aggregator + stock | Third-party models bundled with 250M+ stock assets and a commercial licence |
-| [**Luma Dream Machine**](https://lumalabs.ai/dream-machine) | Hybrid | Ray 3 cinematic moves, 4K HDR, one credit pool |
+| [**OpenArt**](https://openart.ai) | Aggregator | Character-consistency tooling, 100+ models, strong for episodic content |
+| [**Pollo AI**](https://pollo.ai) | Aggregator | Broad model menu with effect templates aimed at short-form |
+| [**SeeVid**](https://seeddance.ai) | Aggregator | Seedance-first catalogue with Kling, Veo and MiniMax alongside |
 | [**fal.ai**](https://fal.ai) | API marketplace | Per-second billing, widest model catalogue, best docs for developers |
 | [**Replicate**](https://replicate.com) | API marketplace | Cheap experimentation, community models, simple HTTP |
 | [**WaveSpeedAI**](https://wavespeed.ai) | API marketplace | Wan 3.0 from $0.05/s, REST + CLI + MCP |
-| [**Google Flow / Gemini**](https://labs.google/flow) | First-party | Cheapest legitimate access to Gemini Omni / Veo tiers |
-| [**Dreamina**](https://dreamina.capcut.com) | First-party | Seedance 2.5/2.0 with CapCut hand-off |
 
-> **Disclosure:** this list is maintained by the team behind SentenceVideo. Competitors are listed with the same detail and linked first-party. No paid placement, no affiliate tags, no ranking bought. If you spot a bias, open an issue — that is what the issue template is for.
+### Adjacent tools — same pipeline, different job
+
+Not video generators, but you will hit all of them before a project ships.
+
+| Tool | Role |
+|---|---|
+| [**HeyGen**](https://www.heygen.com) | Avatar spokespeople, 175+ languages, 4K |
+| [**Synthesia**](https://www.synthesia.io) | Enterprise training video with locked brand avatars |
+| [**D-ID**](https://www.d-id.com) | Talking-head API for photos and presenters |
+| [**Topaz Video AI**](https://www.topazlabs.com/topaz-video-ai) | Upscale, de-noise, frame interpolation for model output |
+| [**ElevenLabs**](https://elevenlabs.io) | Voice cloning and dubbing when native audio is not good enough |
+
+> **Disclosure:** this list is maintained by the team behind SentenceVideo. Every competitor above is listed with the same depth and linked first-party. No paid placement, no affiliate tags, no ranking bought. If you spot a bias, open an issue — that is what the issue template is for.
 
 ---
 
