@@ -175,6 +175,7 @@ One login, several labs, one bill. Listed by access model, not by ranking.
 | [**fal.ai**](https://fal.ai) | API marketplace | Per-second billing, widest model catalogue, best docs for developers |
 | [**Replicate**](https://replicate.com) | API marketplace | Cheap experimentation, community models, simple HTTP |
 | [**WaveSpeedAI**](https://wavespeed.ai) | API marketplace | Wan 3.0 from $0.05/s, REST + CLI + MCP |
+| [**MartLLM**](https://martllm.com) | API marketplace | 1,462 media models behind one key; quotes a request before it runs, failed calls bill $0; keyless MCP endpoint for agents |
 
 ### Adjacent tools — same pipeline, different job
 

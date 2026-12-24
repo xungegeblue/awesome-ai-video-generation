@@ -175,6 +175,7 @@ OpenAI 于 **2026 年 4 月 26 日**关闭 Sora 消费端应用，**2026 年 9 �
 | [**fal.ai**](https://fal.ai) | API 市场 | 按秒计费，模型最全，开发者文档最好 |
 | [**Replicate**](https://replicate.com) | API 市场 | 便宜的试验场，社区模型多，HTTP 调用简单 |
 | [**WaveSpeedAI**](https://wavespeed.ai) | API 市场 | Wan 3.0 低至 $0.05/秒，REST + CLI + MCP |
+| [**MartLLM**](https://martllm.com) | API 市场 | 一个 key 调 1,462 个媒体模型；调用前先报价，失败请求 $0；有免密 MCP 端点供 Agent 用 |
 
 ### 周边工具 — 同一条管线，不同工序
 
